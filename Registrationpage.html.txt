@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration with JS</title>
+  <script>
+    function validateForm() {
+      let name = document.forms["regForm"]["name"].value;
+      let email = document.forms["regForm"]["email"].value;
+      if (name == "" || email == "") {
+        alert("All fields must be filled!");
+        return false;
+      }
+      alert("Registration Successful!");
+    }
+  </script>
+</head>
+<body>
+  <h2>Registration Form with JavaScript</h2>
+  <form name="regForm" onsubmit="return validateForm()">
+    Name: <input type="text" name="name"><br><br>
+    Email: <input type="email" name="email"><br><br>
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>
